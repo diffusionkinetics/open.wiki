@@ -15,7 +15,7 @@ tables based on generics (cassava FromNamedRecord to begin with): `gtable :: (Mo
 
 **busy loading**:
 a loading spinner should be shown for feedback after a form has been submitted
-until it is replaced by the new contents. If using a gif or png, add it to [https://github.com/filopodia/cdn](https://github.com/filopodia/cdn).
+until it is replaced by the new contents. If using a gif or png, add it to [https://github.com/filopodia/cdn](https://github.com/filopodia/cdn); but probably use animated font-awesome icons (http://fontawesome.io/examples/)
 
 **Checkboxes:** checkboxes
 for Boolean values are not really going to work with the current scheme. Fix
