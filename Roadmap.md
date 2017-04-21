@@ -1,4 +1,4 @@
-### Lucid-extras
+## Lucid-extras
 
 **Rdash (balajirrao)**:
 create HTML for dashboards based on Rdash-ui
@@ -11,17 +11,13 @@ tables based on generics (cassava FromNamedRecord to begin with): `gtable :: (Mo
 
  
 
-### Dashdo
-
- 
-
-actionable interactive dashboards for predictive analytics
+## Dashdo
 
 **busy loading**:
 a loading spinner should be shown for feedback after a form has been submitted
 until it is replaced by the new contents. If using a gif or png, add it to [https://github.com/filopodia/cdn](https://github.com/filopodia/cdn).
 
-**Checkboxes: **checkboxes
+**Checkboxes:** checkboxes
 for Boolean values are not really going to work with the current scheme. Fix
 this. Also make sure radio inputs are working (they may be already)
 
@@ -29,8 +25,7 @@ this. Also make sure radio inputs are working (they may be already)
 error message to the user on the webpage. Try to preserve the form state using
 hidden form.
 
-**Multiple
-applications**: waiting on Lucid.Rdash
+**Multiple applications**: waiting on Lucid.Rdash
 
 **layout helpers**:
 waiting on Lucid.Rdash
@@ -50,27 +45,21 @@ is re-established, check that the UUID has changed; if yes, resubmit the form.
 
 **Further goals**:
 
-·        
-GHCJS runner
+* GHCJS runner
 
-·        
-List view, followed by row expanded view
+* List view, followed by row expanded view
 
-·        
-Actions
+* Actions
 
-·        
-Downloadable reports
+* Downloadable reports
 
-·        
-Composable (nestable)
+* Composable (nestable)
 
-·        
-Proxy to show compile errors
+* Proxy to show compile errors
 
  
 
-Examples:
+**Examples:**
 
 * Gapminder dataset: [http://www.gapminder.org/tools/](http://www.gapminder.org/tools/) the
 dataset is available in Numeric.Datasets.Gapminder in datasets.
